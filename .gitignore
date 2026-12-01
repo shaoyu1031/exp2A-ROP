@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+core
+*.core
+ret2text
+ret2shellcode
+ret2syscall
+ret2libc1
+ret2libc2
+exp_*.log
