@@ -1,4 +1,3 @@
-# 实验2A - ret2libc2：结合 gets 将 /bin/sh 写入 BSS 段，并加入 ret 指令解决栈对齐问题
 from pwn import *
 
 context(arch='i386', os='linux', log_level='debug')
