@@ -1,4 +1,3 @@
-# 实验2A - ret2text：覆盖返回地址跳转至程序内置的 system("/bin/sh") 后门
 from pwn import *
 
 # 设置目标架构和日志级别
