@@ -1,4 +1,3 @@
-# 实验2A - ret2libc1：调用动态链接库中的 system 函数并传入内置的 /bin/sh 字符串
 from pwn import *
 
 # 设置目标架构
