@@ -1,3 +1,4 @@
+# 实验2A - ret2syscall：利用 ROPgadget 拼装 execve 系统调用获取 shell
 from pwn import *
 
 # 设置目标架构和日志等级

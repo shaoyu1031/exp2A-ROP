@@ -1,3 +1,4 @@
+# 实验2A - 中级ROP (2016 XDCTF pwn100)：利用 ret2csu 泄露 libc 地址，栈对齐后调用 system 获取 shell
 from pwn import *
 
 # 设置日志级别
